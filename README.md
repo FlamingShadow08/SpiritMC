@@ -1,36 +1,43 @@
 # Spirit
 
-Spirit is an evolving Minecraft software ecosystem, bringing together its launcher, client, and supporting tools under one project.
+Spirit is a Minecraft launcher project focused on providing a clean and modular way to manage Minecraft instances.
 
-This repository is organized as a **monorepo**. Each application remains an independent project, while shared documentation and repository-level configuration live at the root.
+The project is currently in early development. Its features and architecture are being built incrementally, and things may change as development progresses.
 
-## Repository structure
+## Current Development
+
+The current focus is on building the launcher's initial interface and application structure.
+
+Some parts of the interface are still placeholders. For example, instance creation is not yet connected to actual Minecraft installation, storage, or launching.
+
+## Technology Stack
+
+- **Tauri** — Desktop application framework
+- **React** — User interface
+- **TypeScript** — Frontend development
+- **Rust** — Backend
+
+## Repository Structure
 
 ```text
 SpiritMC/
 ├── apps/
-│   ├── launcher/   # Spirit Launcher
-│   └── client/     # Spirit Client
-├── docs/           # Project-wide documentation
-├── .github/        # GitHub configuration and community health files
-├── .gitignore
+│   └── launcher/   # Spirit Launcher
+├── docs/           # Project documentation
+├── .github/        # GitHub configuration
 ├── CONTRIBUTING.md
 ├── LICENSE.md
 └── README.md
 ```
 
-## Project status
-
-Spirit is in early development. Its architecture, tooling, and repository structure may evolve as the project takes shape.
-
-- **Launcher:** Initial development workspace.
-- **Client:** Reserved for future development.
-- **Documentation:** Project-wide architecture, technical decisions, and development documentation.
-
 ## Contributing
 
-Contribution guidelines are available in [CONTRIBUTING.md](CONTRIBUTING.md). For substantial changes, please open an issue first to discuss the proposed scope and direction.
+Contributions and suggestions are welcome.
+
+Before making significant changes, please read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-No open-source license has been selected yet. Until a license is added, all rights are reserved by the respective copyright holder. See [LICENSE.md](LICENSE.md).
+Spirit is distributed under the **Spirit Software Use License (SSUL) 1.0**.
+
+See [LICENSE.md](LICENSE.md) for the full license terms.
